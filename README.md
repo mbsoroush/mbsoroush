@@ -49,6 +49,8 @@ technologies, and collaborating with others on impactful projects.
 
 ### 💬 Large Language Models
 
+- [Digikala LLM Shopping Assistant](https://github.com/mbsoroush/Digikala-LLM-Shopping-Assistant)
+
 - [Data Analysis Chat Assistant](https://github.com/mbsoroush/Data-Analysis-Chat-Assistant)
 
 
