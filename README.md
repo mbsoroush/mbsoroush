@@ -112,28 +112,37 @@ technologies, and collaborating with others on impactful projects.
 - Python, SQL, Java, C++, C, MATLAB
 
 ### 🔧 Technologies
-- PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face Transformers, Pandas, NumPy, Matplotlib, Seaborn, Plotly, OpenCV, Detectron2, Django, Git, GitHub, SQLite, MySQL, PostgreSQL, SQL Server
+- PyTorch, TensorFlow, Keras, scikit‑learn, Pandas, NumPy, Matplotlib, Seaborn, Plotly, OpenCV, Detectron2,
+Hugging Face Transformers, Django, Git, GitHub, SQLite, PostgreSQL, MySQL
 
 ### 📊 Data Science
-- Data Wrangling, Exploratory Data Analysis (EDA), Data Cleaning and Preprocessing, Data Visualization, Feature Engineering, Statistical Analysis, Hypothesis Testing
+- Data Wrangling, Exploratory Data Analysis (EDA), Data Cleaning and Preprocessing, Data Visualization, Feature
+Engineering, Statistical Analysis, Bayesian Inference, Hypothesis Testing
 
 ### 🤖 Machine Learning
-- Supervised, Semi-Supervised, Unsupervised and Reinforcement Learning, Feature Selection, Model Evaluation, Hyperparameter Tuning
+- Supervised, Semi‑Supervised, Unsupervised and Reinforcement Learning, Regression, Classification, Ensemble
+Learning, Clustering, Dimensionality Reduction, Feature Selection, Model Evaluation, Hyperparameter Tuning
 
 ### 🧠 Deep Learning
-- MLPs, CNNs, RNNs, LSTMs, Autoencoders, GANs, Self-Organizing Maps (SOMs), Boltzmann Machines, Transfer Learning, Fine-tuning
+- MLPs, CNNs, RNNs, LSTMs, Autoencoders, GANs, Self‑Organizing Maps (SOMs), Boltzmann Machines, Transfer
+Learning, Fine‑tuning
 
 ### ⚙️ MLOps
-- Docker, GitHub Actions (CI/CD), Unit Testing, Cloud Deployment, Kubernetes, FastAPI, Airflow, MLflow
+- Docker, Kubernetes, Cloud Deployment, FastAPI, MLflow, DVC, Reproducible Pipelines, Airflow, Data Validation
+and Quality Checks, GitHub Actions (CI/CD), Unit Testing
 
 ### 💬 LLMs
-- Prompt Engineering, LLM API Integration, Structured Outputs, Retrieval-Augmented Generation (RAG), AI Agents, LangChain, LangGraph, Text-to-SQL, LLM Guardrails and Safety, LLM Reliability, LLM Observability, Human-in-the-Loop
+- Prompt Engineering, LLM API Integration, Structured Outputs, Retrieval‑Augmented Generation (RAG), AI Agents,
+LangChain, LangGraph, Text‑to‑SQL, LLM Guardrails and Safety, LLM Reliability and Observability
 
 ### 📖 NLP
-- Text Preprocessing and Classification, Transformer Fine-tuning, Parameter-Efficient Fine-Tuning (PEFT)
+- Text preprocessing & normalization, text classification (TF‑IDF + LR, FastText), HF fine‑tuning (ParsBERT, RoBERTa,
+DeBERTa‑v3; multi‑GPU fp16), class imbalance, ensembling, error analysis
 
 ### 👁️ Computer Vision
-- Image Classification, Object Detection (YOLO, SSD, Faster R-CNN), Image Segmentation (U-Net, Mask R-CNN), Image Augmentation
+- Image Classification (ResNet, ConvNeXt, Vision Transformers), Object Detection (YOLO, SSD, Faster R‑CNN,
+RF‑DETR, D‑FINE), Transfer Learning and Fine‑Tuning, Image Processing (Filtering, Edge Detection, Histogram
+Equalization), Image Augmentation
 ---
 
 <!-- ==================== TECH STACK ==================== -->
