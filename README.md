@@ -38,6 +38,7 @@ I am a Computer Engineer with a Bachelor's degree, specializing in Software Engi
 My bootcamp mentoring deepened my expertise in LLMs and MLOps, which are now my main focus through projects involving Generative AI applications (RAG, agents) and reproducible, validated ML pipelines.
 
 I'm passionate about turning real-world problems into practical AI solutions, and I'm always eager to learn and collaborate on work that makes an impact.
+
 ---
 
 <!-- ==================== PROJECTS ==================== -->
