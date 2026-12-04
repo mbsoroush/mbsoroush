@@ -33,14 +33,11 @@
 
 ## 👨‍💻 About Me
 
-I am a Computer Engineer with a Bachelor's degree, specializing in Software Engineering and Artificial Intelligence at Hamedan University of Technology. Since 2022, I have developed hands-on experience in Data Science, Machine Learning, and Deep Learning through academic and client projects, with applications in Computer Vision and NLP. Alongside these projects, I have mentored students
-and served as a teaching assistant for multiple courses over several academic years.
+I am a Computer Engineer with a Bachelor's degree, specializing in Software Engineering and Artificial Intelligence. Since 2022, I have developed hands-on experience in Data Science, Machine Learning, and Deep Learning through academic, freelance, and client projects, with applications in Computer Vision and NLP. Alongside these projects, I have mentored bootcamp students and served as a teaching assistant for multiple courses.
 
-Recently, I've been expanding my expertise in LLMs and MLOps through hands-on projects building Generative AI applications (RAG, agents) and deploying reproducible, validated ML pipelines.
+My bootcamp mentoring deepened my expertise in LLMs and MLOps, which are now my main focus through projects involving Generative AI applications (RAG, agents) and reproducible, validated ML pipelines.
 
-I'm passionate about solving real-world problems, continuously learning modern AI
-technologies, and collaborating with others on impactful projects.
-
+I'm passionate about turning real-world problems into practical AI solutions, and I'm always eager to learn and collaborate on work that makes an impact.
 ---
 
 <!-- ==================== PROJECTS ==================== -->
