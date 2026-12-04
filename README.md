@@ -71,7 +71,7 @@ I'm passionate about turning real-world problems into practical AI solutions, an
 
 ### 👁️ Computer Vision
 
-- [Real-time Object Detection for Self-Driving Cars](https://github.com/mbsoroush/Real-Time-Object-Detection-for-Self-Driving-Cars) .
+- [Real-Time Object Detection for Self-Driving Cars](https://github.com/mbsoroush/Real-Time-Object-Detection-for-Self-Driving-Cars) .
   - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/real-time-object-detection-for-self-driving-cars) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/car-camera-photos)
 
 - [Rice Variety Classification](https://github.com/mbsoroush/RiceVarietyClassification) .
