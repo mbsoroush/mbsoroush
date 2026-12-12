@@ -65,8 +65,8 @@ I'm passionate about turning real-world problems into practical AI solutions, an
 - [Amazon Electronics Review Sentiment Analysis](https://github.com/mbsoroush/Amazon-Electronics-Review-Sentiment-Analysis) 
   - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/amazon-electronics-review-sentiment-analysis) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/amazon-electronics-reviews)
 
-- [Emotion Classification in Natural Language Text](https://github.com/mbsoroush/Emotion-Classification-in-Natural-Language-Text) 
-  - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/emotion-classification-in-natural-language-text) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/emotions-in-persian-texts)
+- [Emotion Classification in Persian Text](https://github.com/mbsoroush/Emotion-Classification-in-Persian-Text) 
+  - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/emotion-classification-in-persian-text) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/emotions-in-persian-texts)
 
 
 ### 👁️ Computer Vision
