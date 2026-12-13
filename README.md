@@ -60,6 +60,9 @@ I'm passionate about turning real-world problems into practical AI solutions, an
 
 - [Apartment Management System](https://github.com/mbsoroush/ApartmentManagementSystem)
 
+- [Language School Management System](https://github.com/mbsoroush/Language-School-Management-System)
+
+
 ### 📖 Natural Language Processing
 
 - [Amazon Electronics Review Sentiment Analysis](https://github.com/mbsoroush/Amazon-Electronics-Review-Sentiment-Analysis) 
