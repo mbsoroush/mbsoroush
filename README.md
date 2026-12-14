@@ -163,7 +163,7 @@ Equalization), Image Augmentation
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=opencv,gcp,githubactions&perline=8" alt="Computer Vision, Cloud and CI/CD">
+  <img src="https://skillicons.dev/icons?i=opencv,gcp,githubactions,gitlab&perline=8" alt="Computer Vision, Cloud, CI/CD and GitLab">
 </p>
 
 <p align="center">
