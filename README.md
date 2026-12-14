@@ -153,20 +153,25 @@ Equalization), Image Augmentation
 <!-- ==================== TECH STACK ==================== -->
 
 
+
 ## 🖥️ Tech Stack
 
+<!-- Programming Languages and Databases -->
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,cpp,c,matlab,mysql,postgres,sqlite&perline=8" alt="Programming Languages and Databases">
 </p>
 
+<!-- Version Control, Infrastructure and Cloud -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,kubernetes,fastapi,django,tensorflow&perline=8" alt="Development, Version Control, Infrastructure and Deep Learning">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,kubernetes,gcp,githubactions&perline=7" alt="Version Control, Infrastructure and Cloud">
 </p>
 
+<!-- AI, Machine Learning and Development Frameworks -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,gcp,githubactions&perline=4" alt="Deep Learning, Computer Vision, Cloud and CI/CD">
+  <img src="https://skillicons.dev/icons?i=fastapi,django,tensorflow,pytorch,opencv&perline=5" alt="AI, Machine Learning and Development Frameworks">
 </p>
 
+<!-- Machine Learning, LLMs and MLOps Tools -->
 <p align="center">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face">
@@ -177,6 +182,7 @@ Equalization), Image Augmentation
   <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow">
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus">
 </p>
+
 
 
 
