@@ -155,16 +155,29 @@ Equalization), Image Augmentation
 ## 🖥️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,matlab,mysql,postgres,sqlite,git,github,docker,kubernetes,fastapi,tensorflow,pytorch,opencv&perline=8" alt="Technology stack icons">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,matlab,mysql,postgres,sqlite&perline=8" alt="Programming Languages and Databases">
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,fastapi,django,tensorflow,pytorch&perline=8" alt="Development, Infrastructure and Deep Learning">
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=opencv,gcp,githubactions&perline=8" alt="Computer Vision, Cloud and CI/CD">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face">
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph">
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
-  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow">
+  <img src="https://img.shields.io/badge/DVC-945DD6?style=flat-square&logo=dvc&logoColor=white" alt="DVC">
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow">
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus">
 </p>
+
+---
 
 ---
 
