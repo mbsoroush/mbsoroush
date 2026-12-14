@@ -114,7 +114,7 @@ I'm passionate about turning real-world problems into practical AI solutions, an
 
 ### 🔧 Technologies
 - PyTorch, TensorFlow, Keras, scikit‑learn, Pandas, NumPy, Matplotlib, Seaborn, Plotly, OpenCV, Detectron2,
-Hugging Face Transformers, Django, Git, GitHub, SQLite, PostgreSQL, MySQL
+Hugging Face Transformers, Django, Git, GitHub, SQLite, PostgreSQL, MySQL, BigQuery
 
 ### 📊 Data Science
 - Data Wrangling, Exploratory Data Analysis (EDA), Data Cleaning and Preprocessing, Data Visualization, Feature
@@ -125,20 +125,24 @@ Engineering, Statistical Analysis, Bayesian Inference, Hypothesis Testing
 Learning, Clustering, Dimensionality Reduction, Feature Selection, Model Evaluation, Hyperparameter Tuning
 
 ### 🧠 Deep Learning
-- MLPs, CNNs, RNNs, LSTMs, Autoencoders, GANs, Self‑Organizing Maps (SOMs), Boltzmann Machines, Transfer
-Learning, Fine‑tuning
+- MLPs; CNNs, ResNet, DenseNet, EfficientNet, MobileNetV3, ConvNeXt‑Tiny, Swin Transformer, DeiT; RNNs, LSTMs,
+GRUs, BiLSTM, TCN, CNN‑LSTM; YOLO, SSD, RF‑DETR, D‑FINE; Autoencoders, GANs, Self‑Organizing Maps (SOMs);
+Transfer Learning, Fine‑tuning
 
 ### ⚙️ MLOps
-- Docker, Kubernetes, Cloud Deployment, FastAPI, MLflow, DVC, Reproducible Pipelines, Airflow, Data Validation
-and Quality Checks, GitHub Actions (CI/CD), Unit Testing
+- Docker, Kubernetes, MLflow, DVC, Airflow, FastAPI, Prometheus metrics, Hash‑pinned Model Bundles, Rolling
+backtest & promotion gates, Drift analysis, Reproducible Pipelines, SQL performance tuning, Data Validation &
+Quality Checks, Leakage‑safe Feature Engineering, PII Handling, GitHub Actions, GitLab CI, pytest
 
-### 💬 LLMs
-- Prompt Engineering, LLM API Integration, Structured Outputs, Retrieval‑Augmented Generation (RAG), AI Agents,
-LangChain, LangGraph, Text‑to‑SQL, LLM Guardrails and Safety, LLM Reliability and Observability
+### 💬 Generative AI & LLMs
+- RAG, Hybrid Retrieval, Embeddings, Grounded Generation with Citation Verification, AI Agents, LangChain,
+LangGraph, Text‑to‑SQL, Self‑correcting Agent Loops, Structured Outputs, Provider‑independent LLM Clients,
+LLM Evaluation, LLM Guardrails and Safety, LLM Reliability and Observability, Prompt Engineering
 
 ### 📖 NLP
-- Text preprocessing & normalization, text classification (TF‑IDF + LR, FastText), HF fine‑tuning (ParsBERT, RoBERTa,
-DeBERTa‑v3; multi‑GPU fp16), class imbalance, ensembling, error analysis
+- Transformer Fine‑tuning (ParsBERT, FaBERT, RoBERTa, DeBERTa‑v3), HF Transformers, Text Classification,
+Sentiment & Emotion Analysis, Text Preprocessing & Normalization, FastText, TF‑IDF + Logistic Regression, Class
+Imbalance Handling, Ensembling, Statistical Evaluation (bootstrap confidence intervals), Error Analysis
 
 ### 👁️ Computer Vision
 - Image Classification (ResNet, ConvNeXt, Vision Transformers), Object Detection (YOLO, SSD, Faster R‑CNN,
