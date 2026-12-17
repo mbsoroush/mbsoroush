@@ -45,14 +45,14 @@ I'm passionate about turning real-world problems into practical AI solutions, an
 
 ## 📂 Projects
 
-### 💬 Large Language Models
+### Large Language Models
 
 - [Digikala LLM Shopping Assistant](https://github.com/mbsoroush/Digikala-LLM-Shopping-Assistant)
 
 - [Data Analysis Chat Assistant](https://github.com/mbsoroush/Data-Analysis-Chat-Assistant)
 
 
-### 🛠️ Software Engineering & MLOps
+### Software Engineering & MLOps
 
 - [Olist Risk MLOps Platform](https://github.com/mbsoroush/Olist-Risk-MLOps-Platform)
 
@@ -63,7 +63,7 @@ I'm passionate about turning real-world problems into practical AI solutions, an
 - [Language School Management System](https://github.com/mbsoroush/Language-School-Management-System)
 
 
-### 📖 Natural Language Processing
+### Natural Language Processing
 
 - [Amazon Electronics Review Sentiment Analysis](https://github.com/mbsoroush/Amazon-Electronics-Review-Sentiment-Analysis) 
   - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/amazon-electronics-review-sentiment-analysis) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/amazon-electronics-reviews)
@@ -72,7 +72,7 @@ I'm passionate about turning real-world problems into practical AI solutions, an
   - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/emotion-classification-in-persian-text) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/emotions-in-persian-texts)
 
 
-### 👁️ Computer Vision
+### Computer Vision
 
 - [Real-Time Object Detection for Self-Driving Cars](https://github.com/mbsoroush/Real-Time-Object-Detection-for-Self-Driving-Cars) .
   - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/real-time-object-detection-for-self-driving-cars) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/car-camera-photos)
@@ -81,7 +81,7 @@ I'm passionate about turning real-world problems into practical AI solutions, an
   - [Kaggle Notebook 1](https://www.kaggle.com/code/mbsoroush/rice-classification-tensorflow-vs-pytorch) | [Kaggle Notebook 2](https://www.kaggle.com/code/mbsoroush/rice-classification-transfer-learning) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/rice-images-dataset)
 
 
-### 🧠 Deep Learning
+### Deep Learning
 
 - [Fraud Screening | Self-Organizing Maps](https://github.com/mbsoroush/FraudScreening) .
   - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/fraud-screening-self-organizing-maps) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/credit-cards-applications)
@@ -90,7 +90,7 @@ I'm passionate about turning real-world problems into practical AI solutions, an
   - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/finance-prediction) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/google-dataset)
 
 
-### 📈🤖 Data Science & Machine Learning
+### Data Science & Machine Learning
 
 - [Customer Segmentation](https://github.com/mbsoroush/CustomerSegmentation) .
   - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/customer-segmentation) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/customer-data)
@@ -109,42 +109,42 @@ I'm passionate about turning real-world problems into practical AI solutions, an
 
 ## 🧰 Skills
 
-### 💻 Programming
+### Programming
 - Python, SQL, Java, C++, C, MATLAB
 
-### 🔧 Technologies
+### Technologies
 - PyTorch, TensorFlow, Keras, scikit‑learn, Pandas, NumPy, Matplotlib, Seaborn, Plotly, OpenCV, Detectron2,
 Hugging Face Transformers, Django, Git, GitHub, SQLite, PostgreSQL, MySQL, BigQuery
 
-### 📊 Data Science
+### Data Science
 - Data Wrangling, Exploratory Data Analysis (EDA), Data Cleaning and Preprocessing, Data Visualization, Feature
 Engineering, Statistical Analysis, Bayesian Inference, Hypothesis Testing
 
-### 🤖 Machine Learning
+### Machine Learning
 - Supervised, Semi‑Supervised, Unsupervised and Reinforcement Learning, Regression, Classification, Ensemble
 Learning, Clustering, Dimensionality Reduction, Feature Selection, Model Evaluation, Hyperparameter Tuning
 
-### 🧠 Deep Learning
+### Deep Learning
 - MLPs; CNNs, ResNet, DenseNet, EfficientNet, MobileNetV3, ConvNeXt‑Tiny, Swin Transformer, DeiT; RNNs, LSTMs,
 GRUs, BiLSTM, TCN, CNN‑LSTM; YOLO, SSD, RF‑DETR, D‑FINE; Autoencoders, GANs, Self‑Organizing Maps (SOMs);
 Transfer Learning, Fine‑tuning
 
-### ⚙️ MLOps
+### MLOps
 - Docker, Kubernetes, MLflow, DVC, Airflow, FastAPI, Prometheus metrics, Hash‑pinned Model Bundles, Rolling
 backtest & promotion gates, Drift analysis, Reproducible Pipelines, SQL performance tuning, Data Validation &
 Quality Checks, Leakage‑safe Feature Engineering, PII Handling, GitHub Actions, GitLab CI, pytest
 
-### 💬 Generative AI & LLMs
+### Generative AI & LLMs
 - RAG, Hybrid Retrieval, Embeddings, Grounded Generation with Citation Verification, AI Agents, LangChain,
 LangGraph, Text‑to‑SQL, Self‑correcting Agent Loops, Structured Outputs, Provider‑independent LLM Clients,
 LLM Evaluation, LLM Guardrails and Safety, LLM Reliability and Observability, Prompt Engineering
 
-### 📖 NLP
+### NLP
 - Transformer Fine‑tuning (ParsBERT, FaBERT, RoBERTa, DeBERTa‑v3), HF Transformers, Text Classification,
 Sentiment & Emotion Analysis, Text Preprocessing & Normalization, FastText, TF‑IDF + Logistic Regression, Class
 Imbalance Handling, Ensembling, Statistical Evaluation (bootstrap confidence intervals), Error Analysis
 
-### 👁️ Computer Vision
+### Computer Vision
 - Image Classification (ResNet, ConvNeXt, Vision Transformers), Object Detection (YOLO, SSD, Faster R‑CNN,
 RF‑DETR, D‑FINE), Transfer Learning and Fine‑Tuning, Image Processing (Filtering, Edge Detection, Histogram
 Equalization), Image Augmentation
