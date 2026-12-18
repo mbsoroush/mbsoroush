@@ -45,7 +45,7 @@ I'm passionate about turning real-world problems into practical AI solutions, an
 
 ## 📂 Projects
 
-### Large Language Models
+### Generative AI & LLMs
 
 - [Digikala LLM Shopping Assistant](https://github.com/mbsoroush/Digikala-LLM-Shopping-Assistant)
 
@@ -63,7 +63,7 @@ I'm passionate about turning real-world problems into practical AI solutions, an
 - [Language School Management System](https://github.com/mbsoroush/Language-School-Management-System)
 
 
-### Natural Language Processing
+### NLP
 
 - [Amazon Electronics Review Sentiment Analysis](https://github.com/mbsoroush/Amazon-Electronics-Review-Sentiment-Analysis) 
   - [Kaggle Notebook](https://www.kaggle.com/code/mbsoroush/amazon-electronics-review-sentiment-analysis) | [Dataset](https://www.kaggle.com/datasets/mbsoroush/amazon-electronics-reviews)
